@@ -10,6 +10,7 @@
 <title>Deepika weds Guntaj — 18 January 2027</title>
 <meta name="description" content="Wedding invitation — Deepika weds Guntaj, Monday 18 January 2027, Malout. Tap the flap to open." />
 <meta property="og:title" content="Deepika weds Guntaj — 18 January 2027" />
+<meta property="og:url" content="https://dhillonguntaj56.github.io/deepika-wedding-invitation/" />
 <meta property="og:description" content="Deepika weds Guntaj - Monday, 18 January 2027, Malout. You are cordially invited." />
 <meta property="og:site_name" content="Deepika weds Guntaj" />
 <meta property="og:image:alt" content="Deepika weds Guntaj — Monday, 18 January 2027, Malout" />
@@ -19,7 +20,6 @@
 <meta property="og:image:width" content="1000" />
 <meta property="og:image:height" content="1374" />
 <meta property="og:image:secure_url" content="https://dhillonguntaj56.github.io/deepika-wedding-invitation/assets/cover.jpg" />
-<meta property="og:url" content="https://dhillonguntaj56.github.io/deepika-wedding-invitation/" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://dhillonguntaj56.github.io/deepika-wedding-invitation/assets/cover.jpg" />
 <meta name="twitter:title" content="Deepika weds Guntaj — 18 January 2027" />
@@ -61,13 +61,13 @@
    boots. (The single-file export embeds each image a single time
    for the same reason: one definition, many references.) */
 /* ================= ONE ASSET PREFIX, COMPUTED ONCE =================
-   The invitation is served either under /deepika-wedding-invitation/
+   The invitation is served either under /wedding-invitation/
    (GitHub Pages) or from the site root. The first path segment
    tells which — every asset URL in the page is built from this
    one value, so the same file works in both places and at any
    guest-link depth. No <base> tag: it breaks the SVG url(#id)
    references (floralA, floralB, stampArt). The static src/href
-   values in the markup keep the /deepika-wedding-invitation/ default,
+   values in the markup keep the /wedding-invitation/ default,
    which is the real deployment; with JavaScript on, the
    data-asset pass at the top of the main script rewrites them
    to this prefix, and without JavaScript the fallback still
@@ -81,7 +81,7 @@ var ASSET_BASE = (function(){
      EMBEDDED_IMAGES resolves under the relative assets/ folder.
      The fonts and the music never use this prefix — both are
      embedded as data URIs below. The GitHub deployment keeps the
-     computed /deepika-wedding-invitation/ prefix from the master source. */
+     computed /wedding-invitation/ prefix from the master source. */
   return "assets/";
 })();
 var EMBEDDED_IMAGES = {
@@ -2067,9 +2067,6 @@ window.setTimeout(window.__dismissInviteLoader, 12000);
     <label class="pers-label" id="persEnLabel" for="persInputEn">Guest&rsquo;s name in English</label>
     <input class="pers-input" id="persInputEn" type="text" autocomplete="off" autocapitalize="words"
            placeholder="Name in English" aria-label="Guest&rsquo;s name in English" />
-    <label class="pers-label" id="persBaseLabel" for="persBase">This invitation&rsquo;s link</label>
-    <input class="pers-input" id="persBase" type="url" autocomplete="off"
-           placeholder="Paste this invitation&rsquo;s link here" />
     <span class="pers-label" id="persSideLabel" style="display:none">Family side</span>
     <div class="pers-side" role="group" aria-label="Family side" style="display:none">
       <button type="button" id="persSideDadka" aria-pressed="true">Dadka</button>
@@ -2104,7 +2101,7 @@ window.setTimeout(window.__dismissInviteLoader, 12000);
   "use strict";
 
   /* rewrite every static asset reference from the one computed
-     prefix: the markup carries /deepika-wedding-invitation/ as its
+     prefix: the markup carries /wedding-invitation/ as its
      no-JavaScript default (the real deployment), and this pass
      turns it into ASSET_BASE for the root-served copy. Runs
      first, before anything reads a src or href. */
@@ -2124,10 +2121,10 @@ window.setTimeout(window.__dismissInviteLoader, 12000);
           persJagoLabel:"Include the Jago card",
           persBtn:"Address it to a guest", persTitle:"Who is this invitation for?",
           persNote:"Type the guest\u2019s name in English. The envelope is addressed to them by that name in both the English and Punjabi views.",
-          persEnLabel:"Guest\u2019s name in English", persEnPlaceholder:"Name in English", persBaseLabel:"This invitation’s link", persBasePlaceholder:"Paste this invitation’s link here",
+          persEnLabel:"Guest\u2019s name in English", persEnPlaceholder:"Name in English",
           persPaLabel:"Guest\u2019s name in Punjabi", persPaPlaceholder:"Name in Punjabi",
           persLinkLabel:"This guest\u2019s own link — copy the whole link and send it to them:",
-          persNeed:"Type the guest\u2019s name and paste this invitation\u2019s link, then tap Done and their link will appear here.",
+          persNeed:"Type the guest\u2019s name first, then tap Done and their link will appear here.",
           persCopy:"Copy", persCopied:"Copied", persCopyHold:"Press & hold to copy", persDone:"Done", persClose:"Close",
           calTitle:"January 2027", calLegend:"Sun 17 · Jago — Mon 18 · Anand Karaj",
           calWd:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
@@ -2145,10 +2142,10 @@ window.setTimeout(window.__dismissInviteLoader, 12000);
           persJagoLabel:"ਜਾਗੋ ਕਾਰਡ ਸ਼ਾਮਲ ਕਰੋ",
           persBtn:"ਮਹਿਮਾਨ ਦਾ ਨਾਂ ਲਿਖੋ", persTitle:"ਇਹ ਸੱਦਾ ਕਿਸ ਲਈ ਹੈ?",
           persNote:"ਮਹਿਮਾਨ ਦਾ ਨਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਲਿਖੋ। ਲਿਫ਼ਾਫ਼ੇ ਉੱਤੇ ਉਹੀ ਨਾਂ ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਪੰਜਾਬੀ ਦੋਵਾਂ ਨਜ਼ਰੀਆਂ ਵਿੱਚ ਦਿਖੇਗਾ।",
-          persEnLabel:"ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਨਾਂ", persEnPlaceholder:"ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਨਾਂ", persBaseLabel:"ਇਸ ਸੱਦੇ ਦਾ ਲਿੰਕ", persBasePlaceholder:"ਇਸ ਸੱਦੇ ਦਾ ਲਿੰਕ ਇੱਥੇ ਪਾਓ",
+          persEnLabel:"ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਨਾਂ", persEnPlaceholder:"ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਨਾਂ",
           persPaLabel:"ਪੰਜਾਬੀ ਵਿੱਚ ਨਾਂ", persPaPlaceholder:"ਪੰਜਾਬੀ ਵਿੱਚ ਨਾਂ",
           persLinkLabel:"ਮਹਿਮਾਨ ਦਾ ਆਪਣਾ ਲਿੰਕ — ਪੂਰਾ ਲਿੰਕ ਕਾਪੀ ਕਰਕੇ ਉਹਨਾਂ ਨੂੰ ਭੇਜੋ:",
-          persNeed:"ਪਹਿਲਾਂ ਮਹਿਮਾਨ ਦਾ ਨਾਂ ਅਤੇ ਇਸ ਸੱਦੇ ਦਾ ਲਿੰਕ ਲਿਖੋ — ਫਿਰ ਹੋ ਗਿਆ ਦਬਾਓ, ਉਹਨਾਂ ਦਾ ਲਿੰਕ ਇੱਥੇ ਆ ਜਾਵੇਗਾ।",
+          persNeed:"ਪਹਿਲਾਂ ਮਹਿਮਾਨ ਦਾ ਨਾਂ ਲਿਖੋ — ਫਿਰ ਹੋ ਗਿਆ ਦਬਾਓ, ਉਹਨਾਂ ਦਾ ਲਿੰਕ ਇੱਥੇ ਆ ਜਾਵੇਗਾ।",
           persCopy:"ਕਾਪੀ ਕਰੋ", persCopied:"ਕਾਪੀ ਹੋ ਗਿਆ", persCopyHold:"ਦਬਾ ਕੇ ਰੱਖ ਕੇ ਕਾਪੀ ਕਰੋ", persDone:"ਹੋ ਗਿਆ", persClose:"ਬੰਦ ਕਰੋ",
           calTitle:"ਜਨਵਰੀ 2027", calLegend:"ਐਤਵਾਰ 17 · ਜਾਗੋ — ਸੋਮਵਾਰ 18 · ਅਨੰਦ ਕਾਰਜ",
           calWd:["ਸੋਮ","ਮੰਗਲ","ਬੁੱਧ","ਵੀਰ","ਸ਼ੁੱਕਰ","ਸ਼ਨੀ","ਐਤ"],
@@ -2312,8 +2309,9 @@ window.setTimeout(window.__dismissInviteLoader, 12000);
      invitation's own address. Returns a params object in the query
      form's vocabulary — { to, side, jago } — or null when the path
      is not a guest path. The page may also be served under the
-     /deepika-wedding-invitation/ subpath on the old host, so a leading
-     segment of that name is stripped first; a trailing index.html
+     /deepika-wedding-invitation/ subpath (or the old host's
+     /wedding-invitation/ subpath), so a leading segment of either
+     name is stripped first; a trailing index.html
      is ignored. The shape is checked strictly — [name],
      [name, nojago], [d|n|f, name], [d|n|f, name, nojago] and
      nothing else — so an ordinary host path (the site root, a
@@ -2517,10 +2515,6 @@ window.setTimeout(window.__dismissInviteLoader, 12000);
     if (lp) lp.textContent = STR[l].persPaLabel;
     var piE = document.getElementById("persInputEn");
     if (piE){ piE.setAttribute("placeholder", STR[l].persEnPlaceholder); piE.setAttribute("aria-label", STR[l].persEnLabel); }
-    var pbl = document.getElementById("persBaseLabel");
-    if (pbl) pbl.textContent = STR[l].persBaseLabel;
-    var piB = document.getElementById("persBase");
-    if (piB) piB.setAttribute("placeholder", STR[l].persBasePlaceholder);
     var piP = document.getElementById("persInputPa");
     if (piP){ piP.setAttribute("placeholder", STR[l].persPaPlaceholder); piP.setAttribute("aria-label", STR[l].persPaLabel); }
     var pl = document.getElementById("persLinkLabel");
@@ -3813,10 +3807,10 @@ window.setTimeout(window.__dismissInviteLoader, 12000);
     if (persSide === "nanka") q += "&side=nanka";
     else if (persSide === "friends") q += "&side=friends";
     if (!persJago) q += "&jago=0";
-    var baseEl = document.getElementById("persBase");
-    var base = baseEl ? (baseEl.value || "").replace(/\s+/g, "").replace(/\/+$/, "") : "";
-    if (!base) return "";
-    var link = base + "/" + q;
+    /* The base is this invitation's own public address, built in
+       above — the sender never pastes it. Type a name, tap Done,
+       copy the finished link: that is the whole process. */
+    var link = INVITE_BASE + "/" + q;
     /* No ?pa= rides on a generated link: URL-encoded Gurmukhi would
        balloon it to several lines in a chat message. Links already
        sent with ?pa= still open addressed in Punjabi — the page
@@ -3978,8 +3972,6 @@ window.setTimeout(window.__dismissInviteLoader, 12000);
     persOverlay.addEventListener("click", function(ev){ if (ev.target === persOverlay) closePers(); });
     document.addEventListener("keydown", function(ev){ if (ev.key === "Escape" && persOverlay.classList.contains("open")) closePers(); });
     persInputEn.addEventListener("input", function(){ persNeed.style.display = "none"; syncPersPanel(); });
-    var persBaseEl = document.getElementById("persBase");
-    if (persBaseEl) persBaseEl.addEventListener("input", function(){ persNeed.style.display = "none"; hideGuestLink(); });
     wireCopy(persCopy, persFullLink);
     /* tapping the link itself selects the whole of it, so a sender
        copying by hand on a phone can never grab only part of it and
